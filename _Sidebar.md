@@ -1,3 +1,3 @@
-Quiénes somos?
+Who we are
 
-Quiénes son nuestros hijos?
+Who are our kids
