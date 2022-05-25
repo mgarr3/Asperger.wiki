@@ -1,3 +1,3 @@
-¡Bienvenido a la Wiki sobre Asperger!
+Welcome to our Wiki!
 
 lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum lorem ipsum
